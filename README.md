@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Pedro Vinicius Rodrigues 
+#Vinicius Rodrigues 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/pedro-vinicius-rodrigues-9b85422a5/)
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat&logo=Gmail&logoColor=white)](mailto:pevinicius.rodrigues@gmail.com)
 
